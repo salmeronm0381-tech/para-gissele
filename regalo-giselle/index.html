@@ -1,0 +1,62 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Para Giselle • Con sinceridad ✨</title>
+    <meta name="description" content="Un pequeño espacio hecho con calma y respeto.">
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <script src="https://jsdelivr.net"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="nightCanvas"></canvas>
+    <div class="mist-glow glow-blue"></div>
+    <div class="mist-glow glow-gold"></div>
+
+    <button class="piano-pill hidden" id="pianoBtn" onclick="toggleAudio()">
+        <span class="sound-wave" id="soundWave"><i></i><i></i><i></i><i></i></span>
+        <span id="pianoLabel">Piano suave</span>
+    </button>
+
+    <main class="sanctuary-card">
+        <div class="light-track">
+            <div class="light-progress" id="lightProgress"></div>
+        </div>
+
+        <div class="moon-emblem" onclick="createRippleSpark()">
+            <svg viewBox="0 0 140 120" class="moon-svg" id="moonSvg">
+                <defs>
+                    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+                        <stop offset="0%" stop-color="#fef3c7" stop-opacity="0.95"/>
+                        <stop offset="70%" stop-color="#f5d0a9" stop-opacity="0.4"/>
+                        <stop offset="100%" stop-color="#f5d0a9" stop-opacity="0"/>
+                    </radialGradient>
+                </defs>
+                <circle cx="70" cy="60" r="46" fill="url(#moonGlow)"/>
+                <path d="M78 28 A32 32 0 1 0 102 82 A26 26 0 1 1 78 28 Z" fill="#fef3c7"/>
+                <circle cx="96" cy="40" r="2.2" fill="#fde68a" class="twinkle-star"/>
+                <circle cx="108" cy="58" r="1.8" fill="#fde68a" class="twinkle-star"/>
+                <circle cx="42" cy="36" r="2" fill="#fde68a" class="twinkle-star"/>
+            </svg>
+        </div>
+
+        <div class="text-chamber" id="textChamber">
+            <span class="chapter-kicker" id="chapterKicker">PARA GISELLE</span>
+            <h1 class="serif-heading" id="serifHeading">Un momento de calma</h1>
+            <p class="body-copy" id="bodyCopy">
+                Quise hacer algo distinto, sin ruido y con total honestidad. Toca el botón para empezar:
+            </p>
+        </div>
+
+        <div class="controls-stack" id="controlsStack">
+            <button class="btn-nostalgia" onclick="startStory()">Comenzar ✨</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
